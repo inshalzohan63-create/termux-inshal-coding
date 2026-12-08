@@ -10,10 +10,18 @@ RESET='\033[0m'
 
 clear
 
-# Banner
-echo -e "${CYAN}=========================================${RESET}"
-echo -e "${GREEN}           IP ADDRESS FINDER             ${RESET}"
-echo -e "${MAGENTA}          Created by - Inshal            ${RESET}"
+# Slanted ASCII Banner ("INSHAL")
+echo -e "${CYAN}"
+cat << "EOF"
+   ________  ________ __  _____    __ 
+  /  _/ __ \/ ___/ / / / /   | / / 
+  / // / / /\__ \/ /_/ / / /| | / /  
+_/ // / / /___/ / __  / / ___ |/ /___
+/___/_/ /_//____/_/ /_/ /_/  |_/_____/
+EOF
+echo -e "${RESET}"
+
+echo -e "${MAGENTA}          Created by - Inshal${RESET}"
 echo -e "${CYAN}=========================================${RESET}"
 echo ""
 
